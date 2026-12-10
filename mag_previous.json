@@ -1,49 +1,38 @@
 {
   "source_id": "guarino-historicos-v13",
-  "baseline_date": "02/12/2026",
+  "baseline_date": "09/12/2026",
   "baseline_prices": {
     "novillos_431_460": {
-      "min_corriente": 3900,
-      "max_corriente": 4200,
-      "maximo": 4300,
-      "kilos": 446,
+      "min_corriente": 4100,
+      "max_corriente": 4300,
+      "maximo": 4400,
+      "kilos": 435,
       "changes": {
-        "min_corriente": -7.14,
-        "max_corriente": -4.55,
-        "maximo": -4.44
+        "min_corriente": 5.13,
+        "max_corriente": 1.18,
+        "maximo": 2.33
       }
     },
     "novillos_461_490": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4300,
-      "kilos": 474,
+      "min_corriente": 3900,
+      "max_corriente": 4300,
+      "maximo": 4400,
+      "kilos": 464,
       "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
-        "maximo": 0
+        "min_corriente": 0,
+        "max_corriente": 0,
+        "maximo": 2.33
       }
     },
     "novillos_491_520": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4200,
-      "kilos": 510,
+      "min_corriente": 3900,
+      "max_corriente": 4300,
+      "maximo": 4350,
+      "kilos": 506,
       "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
-        "maximo": 0
-      }
-    },
-    "novillos_mas_520": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4200,
-      "kilos": 533,
-      "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
-        "maximo": -0.47
+        "min_corriente": 0,
+        "max_corriente": 0,
+        "maximo": 3.57
       }
     },
     "novillos_regulares": {
@@ -59,35 +48,35 @@
     },
     "novillitos_300_350": {
       "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4700,
-      "kilos": 345,
+      "max_corriente": 4800,
+      "maximo": 5120,
+      "kilos": 290,
       "changes": {
         "min_corriente": null,
-        "max_corriente": null,
-        "maximo": -4.08
+        "max_corriente": 0,
+        "maximo": 4.49
       }
     },
     "novillitos_351_390": {
       "min_corriente": 4200,
       "max_corriente": 4600,
-      "maximo": 4700,
-      "kilos": 353,
+      "maximo": 4800,
+      "kilos": 351,
       "changes": {
         "min_corriente": -2.33,
-        "max_corriente": 0,
-        "maximo": -2.08
+        "max_corriente": -4.17,
+        "maximo": 0
       }
     },
     "novillitos_391_430": {
       "min_corriente": 4000,
-      "max_corriente": 4400,
-      "maximo": 4500,
-      "kilos": 406,
+      "max_corriente": 4500,
+      "maximo": 4620,
+      "kilos": 400,
       "changes": {
-        "min_corriente": -2.44,
+        "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": -0.43
       }
     },
     "novillitos_regulares": {
@@ -103,35 +92,35 @@
     },
     "vaquillonas_300_350": {
       "min_corriente": 4200,
-      "max_corriente": 4600,
-      "maximo": 4800,
-      "kilos": 294,
+      "max_corriente": 4800,
+      "maximo": 5140,
+      "kilos": 310,
       "changes": {
-        "min_corriente": -2.33,
-        "max_corriente": 0,
-        "maximo": -4
+        "min_corriente": 0,
+        "max_corriente": 2.13,
+        "maximo": 3.63
       }
     },
     "vaquillonas_351_390": {
       "min_corriente": 4000,
       "max_corriente": 4200,
-      "maximo": 4250,
-      "kilos": 352,
+      "maximo": 4400,
+      "kilos": 354,
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": -3.41
+        "maximo": -1.12
       }
     },
     "vaquillonas_391_430": {
       "min_corriente": null,
       "max_corriente": null,
       "maximo": 4000,
-      "kilos": 398,
+      "kilos": 392,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
-        "maximo": -2.44
+        "maximo": -6.98
       }
     },
     "vaquillonas_regulares": {
@@ -146,19 +135,19 @@
       }
     },
     "vacas_buenas_especiales": {
-      "min_corriente": 2800,
+      "min_corriente": 2900,
       "max_corriente": 3000,
-      "maximo": 3500,
-      "kilos": 480,
+      "maximo": 4000,
+      "kilos": 460,
       "changes": {
         "min_corriente": 0,
-        "max_corriente": 0,
-        "maximo": -6.67
+        "max_corriente": -3.23,
+        "maximo": 5.26
       }
     },
     "vacas_regulares": {
-      "min_corriente": 2700,
-      "max_corriente": 2800,
+      "min_corriente": 2800,
+      "max_corriente": 2900,
       "maximo": null,
       "kilos": null,
       "changes": {
@@ -169,8 +158,8 @@
     },
     "conserva_buena": {
       "min_corriente": null,
-      "max_corriente": 2500,
-      "maximo": 2600,
+      "max_corriente": 2600,
+      "maximo": 2800,
       "kilos": null,
       "changes": {
         "min_corriente": null,
@@ -179,7 +168,7 @@
       }
     },
     "conserva_inferior": {
-      "min_corriente": 2300,
+      "min_corriente": 2400,
       "max_corriente": null,
       "maximo": null,
       "kilos": null,
@@ -192,55 +181,77 @@
     "toros_buenos_especiales": {
       "min_corriente": null,
       "max_corriente": 3400,
-      "maximo": 3550,
-      "kilos": 850,
+      "maximo": 3450,
+      "kilos": 600,
       "changes": {
         "min_corriente": null,
-        "max_corriente": -5.56,
-        "maximo": -4.05
+        "max_corriente": -2.86,
+        "maximo": -4.17
       }
     },
     "toros_regulares": {
-      "min_corriente": 2600,
+      "min_corriente": 2800,
       "max_corriente": null,
       "maximo": null,
       "kilos": null,
       "changes": {
-        "min_corriente": -7.14,
+        "min_corriente": -6.67,
         "max_corriente": null,
         "maximo": null
       }
+    },
+    "novillos_mas_520": {
+      "min_corriente": null,
+      "max_corriente": null,
+      "maximo": 4100,
+      "kilos": 532,
+      "changes": {
+        "min_corriente": null,
+        "max_corriente": null,
+        "maximo": 0
+      }
     }
   },
-  "last_date": "04/12/2026",
+  "last_date": "09/12/2026",
   "last_prices": {
     "novillos_431_460": {
-      "min_corriente": 3900.0,
-      "max_corriente": 4250.0,
-      "maximo": 4300.0,
-      "kilos": 432.0,
+      "min_corriente": 4100.0,
+      "max_corriente": 4300.0,
+      "maximo": 4400.0,
+      "kilos": 435.0,
       "changes": {
         "min_corriente": 0.0,
-        "max_corriente": 1.19,
+        "max_corriente": 0.0,
         "maximo": 0.0
       }
     },
     "novillos_461_490": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4300.0,
-      "kilos": 480.0,
+      "min_corriente": 3900.0,
+      "max_corriente": 4300.0,
+      "maximo": 4400.0,
+      "kilos": 464.0,
       "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
+        "min_corriente": 0.0,
+        "max_corriente": 0.0,
         "maximo": 0.0
       }
     },
     "novillos_491_520": {
+      "min_corriente": 3900.0,
+      "max_corriente": 4300.0,
+      "maximo": 4350.0,
+      "kilos": 506.0,
+      "changes": {
+        "min_corriente": 0.0,
+        "max_corriente": 0.0,
+        "maximo": 0.0
+      }
+    },
+    "novillos_mas_520": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4200.0,
-      "kilos": 495.0,
+      "maximo": 4100.0,
+      "kilos": 532.0,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -260,35 +271,35 @@
     },
     "novillitos_300_350": {
       "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4900.0,
-      "kilos": 325.0,
+      "max_corriente": 4800.0,
+      "maximo": 5120.0,
+      "kilos": 290.0,
       "changes": {
         "min_corriente": null,
-        "max_corriente": null,
-        "maximo": 4.26
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "novillitos_351_390": {
-      "min_corriente": 4300.0,
-      "max_corriente": 4800.0,
+      "min_corriente": 4200.0,
+      "max_corriente": 4600.0,
       "maximo": 4800.0,
-      "kilos": 359.0,
+      "kilos": 351.0,
       "changes": {
-        "min_corriente": 2.38,
-        "max_corriente": 4.35,
-        "maximo": 2.13
+        "min_corriente": 0.0,
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "novillitos_391_430": {
       "min_corriente": 4000.0,
       "max_corriente": 4500.0,
-      "maximo": 4640.0,
-      "kilos": 392.0,
+      "maximo": 4620.0,
+      "kilos": 400.0,
       "changes": {
         "min_corriente": 0.0,
-        "max_corriente": 2.27,
-        "maximo": 3.11
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "novillitos_regulares": {
@@ -304,35 +315,35 @@
     },
     "vaquillonas_300_350": {
       "min_corriente": 4200.0,
-      "max_corriente": 4700.0,
-      "maximo": 4960.0,
-      "kilos": 300.0,
+      "max_corriente": 4800.0,
+      "maximo": 5140.0,
+      "kilos": 310.0,
       "changes": {
         "min_corriente": 0.0,
-        "max_corriente": 2.17,
-        "maximo": 3.33
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "vaquillonas_351_390": {
       "min_corriente": 4000.0,
       "max_corriente": 4200.0,
-      "maximo": 4450.0,
-      "kilos": 370.0,
+      "maximo": 4400.0,
+      "kilos": 354.0,
       "changes": {
         "min_corriente": 0.0,
         "max_corriente": 0.0,
-        "maximo": 4.71
+        "maximo": 0.0
       }
     },
     "vaquillonas_391_430": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4300.0,
-      "kilos": 400.0,
+      "maximo": 4000.0,
+      "kilos": 392.0,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
-        "maximo": 7.5
+        "maximo": 0.0
       }
     },
     "vaquillonas_regulares": {
@@ -348,13 +359,13 @@
     },
     "vacas_buenas_especiales": {
       "min_corriente": 2900.0,
-      "max_corriente": 3100.0,
-      "maximo": 3800.0,
-      "kilos": 432.0,
+      "max_corriente": 3000.0,
+      "maximo": 4000.0,
+      "kilos": 460.0,
       "changes": {
-        "min_corriente": 3.57,
-        "max_corriente": 3.33,
-        "maximo": 8.57
+        "min_corriente": 0.0,
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "vacas_regulares": {
@@ -363,8 +374,8 @@
       "maximo": null,
       "kilos": null,
       "changes": {
-        "min_corriente": 3.7,
-        "max_corriente": 3.57,
+        "min_corriente": 0.0,
+        "max_corriente": 0.0,
         "maximo": null
       }
     },
@@ -375,8 +386,8 @@
       "kilos": null,
       "changes": {
         "min_corriente": null,
-        "max_corriente": 4.0,
-        "maximo": 7.69
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "conserva_inferior": {
@@ -385,43 +396,43 @@
       "maximo": null,
       "kilos": null,
       "changes": {
-        "min_corriente": 4.35,
+        "min_corriente": 0.0,
         "max_corriente": null,
         "maximo": null
       }
     },
     "toros_buenos_especiales": {
       "min_corriente": null,
-      "max_corriente": 3500.0,
-      "maximo": 3600.0,
-      "kilos": 705.0,
+      "max_corriente": 3400.0,
+      "maximo": 3450.0,
+      "kilos": 600.0,
       "changes": {
         "min_corriente": null,
-        "max_corriente": 2.94,
-        "maximo": 1.41
+        "max_corriente": 0.0,
+        "maximo": 0.0
       }
     },
     "toros_regulares": {
-      "min_corriente": 3000.0,
+      "min_corriente": 2800.0,
       "max_corriente": null,
       "maximo": null,
       "kilos": null,
       "changes": {
-        "min_corriente": 15.38,
+        "min_corriente": 0.0,
         "max_corriente": null,
         "maximo": null
       }
     }
   },
   "indices": {
-    "inmag_novillo": 3837.454,
-    "igmag_general": 3426.337,
-    "arrendamiento": 3919.093
+    "inmag_novillo": 3806.141,
+    "igmag_general": 3503.304,
+    "arrendamiento": 3891.205
   },
   "indices_changes": {
-    "inmag_novillo": 1.7,
-    "igmag_general": -0.8,
-    "arrendamiento": 2.4
+    "inmag_novillo": -0.8,
+    "igmag_general": 2.2,
+    "arrendamiento": -0.7
   },
   "indices_monthly": {
     "inmag_novillo": {
@@ -440,5 +451,5 @@
       "variacion": -0.5
     }
   },
-  "index_date": "04/12/2026"
+  "index_date": "09/12/2026"
 }
