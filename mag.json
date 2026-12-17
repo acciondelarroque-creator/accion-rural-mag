@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-16T22:02:09.186829+00:00",
+  "updated": "2026-12-17T02:40:02.488Z",
   "source": "Guarino Producciones · Mercado Agroganadero de Cañuelas (MAG)",
-  "url": "https://www.grupoguarino.com.ar/precios-mag/?accionrural_cache=1797458522",
-  "index_url": "https://www.grupoguarino.com.ar/historicos/?rmag_tab=indices",
+  "url": "https://www.grupoguarino.com.ar/precios-mag/",
+  "index_url": "https://www.grupoguarino.com.ar/historicos/",
   "date": "16/12/2026",
   "index_date": "16/12/2026",
   "comparison_date": "15/12/2026",
   "heads": 8933,
   "trucks": 249,
-  "week_heads": null,
+  "week_heads": 18921,
   "label": "Mín. Corriente / Máx. Corriente / Máximos",
   "categories": {
     "novillos_431_460": "Novillos 431/460",
@@ -40,7 +40,7 @@
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": -0.67
       }
     },
     "novillos_461_490": {
@@ -50,30 +50,8 @@
       "kilos": 475,
       "changes": {
         "min_corriente": 0,
-        "max_corriente": 0,
-        "maximo": 0
-      }
-    },
-    "novillos_491_520": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4350,
-      "kilos": 491,
-      "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
-        "maximo": 0
-      }
-    },
-    "novillos_mas_520": {
-      "min_corriente": null,
-      "max_corriente": null,
-      "maximo": 4250,
-      "kilos": 530,
-      "changes": {
-        "min_corriente": null,
-        "max_corriente": null,
-        "maximo": 0
+        "max_corriente": -2.27,
+        "maximo": -4
       }
     },
     "novillos_regulares": {
@@ -95,7 +73,7 @@
       "changes": {
         "min_corriente": null,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": 2
       }
     },
     "novillitos_351_390": {
@@ -106,7 +84,7 @@
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": 6.81
       }
     },
     "novillitos_391_430": {
@@ -117,7 +95,7 @@
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": -2.13
       }
     },
     "novillitos_regulares": {
@@ -139,7 +117,7 @@
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": -1.16
       }
     },
     "vaquillonas_351_390": {
@@ -150,7 +128,7 @@
       "changes": {
         "min_corriente": 0,
         "max_corriente": 0,
-        "maximo": 0
+        "maximo": -2.22
       }
     },
     "vaquillonas_391_430": {
@@ -182,8 +160,8 @@
       "kilos": 445,
       "changes": {
         "min_corriente": 0,
-        "max_corriente": 0,
-        "maximo": 0
+        "max_corriente": -3.13,
+        "maximo": 5.56
       }
     },
     "vacas_regulares": {
@@ -226,8 +204,8 @@
       "kilos": 848,
       "changes": {
         "min_corriente": null,
-        "max_corriente": 0,
-        "maximo": 0
+        "max_corriente": 2.86,
+        "maximo": -2.63
       }
     },
     "toros_regulares": {
@@ -240,6 +218,28 @@
         "max_corriente": null,
         "maximo": null
       }
+    },
+    "novillos_491_520": {
+      "min_corriente": null,
+      "max_corriente": null,
+      "maximo": 4350,
+      "kilos": 491,
+      "changes": {
+        "min_corriente": null,
+        "max_corriente": null,
+        "maximo": null
+      }
+    },
+    "novillos_mas_520": {
+      "min_corriente": null,
+      "max_corriente": null,
+      "maximo": 4250,
+      "kilos": 530,
+      "changes": {
+        "min_corriente": null,
+        "max_corriente": null,
+        "maximo": null
+      }
     }
   },
   "indices": {
@@ -248,8 +248,8 @@
     "arrendamiento": 3903.274
   },
   "indices_changes": {
-    "inmag_novillo": -5.7,
-    "igmag_general": -3.1,
+    "inmag_novillo": -7.5,
+    "igmag_general": 1.5,
     "arrendamiento": -5
   },
   "indices_monthly": {
