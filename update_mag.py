@@ -289,7 +289,20 @@ def main():
     # Si la fecha encontrada es igual a la última fecha guardada en el estado,
     # usamos la referencia histórica; si es una rueda nueva, tomamos la última
     # rueda publicada que estaba en mag.json antes del cambio.
-    if fecha == estado.get("last_date") and estado.get("baseline_prices"):
+    if fecha == salida_anterior.get("date") and salida_anterior.get("comparison_date"):
+        # Reejecución de la misma rueda: conservar SIEMPRE la base de comparación
+        # original; nunca comparar una rueda consigo misma.
+        baseline_date = salida_anterior.get("comparison_date")
+        if estado.get("baseline_date") == baseline_date and estado.get("baseline_prices"):
+            baseline_prices = estado.get("baseline_prices", {})
+        elif estado.get("last_date") == baseline_date and estado.get("last_prices"):
+            baseline_prices = estado.get("last_prices", {})
+        else:
+            raise RuntimeError(
+                f"No se puede reconstruir la base de comparación {baseline_date}; "
+                "se evita publicar variaciones falsas en cero."
+            )
+    elif fecha == estado.get("last_date") and estado.get("baseline_prices"):
         baseline_date = estado.get("baseline_date")
         baseline_prices = estado.get("baseline_prices", {})
     elif salida_anterior.get("date") and salida_anterior.get("prices"):
