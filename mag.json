@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:29:53.552499+00:00",
+  "updated": "2027-01-01T14:00:42+00:00",
   "source": "Guarino Producciones · Mercado Agroganadero de Cañuelas (MAG)",
   "url": "https://www.grupoguarino.com.ar/precios-mag/?accionrural_cache=1798680590",
   "index_url": "https://www.grupoguarino.com.ar/historicos/?rmag_tab=indices",
@@ -35,8 +35,8 @@
     "novillitos_300_350": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4900.0,
-      "kilos": 322.0,
+      "maximo": 4900,
+      "kilos": 322,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -46,19 +46,19 @@
     "novillitos_351_390": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4700.0,
-      "kilos": 370.0,
+      "maximo": 4700,
+      "kilos": 370,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
-        "maximo": -6.0
+        "maximo": -6
       }
     },
     "novillitos_391_430": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4600.0,
-      "kilos": 415.0,
+      "maximo": 4600,
+      "kilos": 415,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -68,8 +68,8 @@
     "vaquillonas_300_350": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 5100.0,
-      "kilos": 290.0,
+      "maximo": 5100,
+      "kilos": 290,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -79,8 +79,8 @@
     "vaquillonas_351_390": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 4300.0,
-      "kilos": 360.0,
+      "maximo": 4300,
+      "kilos": 360,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -89,9 +89,9 @@
     },
     "vacas_buenas_especiales": {
       "min_corriente": null,
-      "max_corriente": 3200.0,
-      "maximo": 3900.0,
-      "kilos": 438.0,
+      "max_corriente": 3200,
+      "maximo": 3900,
+      "kilos": 438,
       "changes": {
         "min_corriente": null,
         "max_corriente": -5.88,
@@ -99,7 +99,7 @@
       }
     },
     "vacas_regulares": {
-      "min_corriente": 2800.0,
+      "min_corriente": 2800,
       "max_corriente": null,
       "maximo": null,
       "kilos": null,
@@ -111,22 +111,22 @@
     },
     "conserva_buena": {
       "min_corriente": null,
-      "max_corriente": 2500.0,
-      "maximo": 2600.0,
+      "max_corriente": 2500,
+      "maximo": 2600,
       "kilos": null,
       "changes": {
         "min_corriente": null,
-        "max_corriente": 0.0,
-        "maximo": 0.0
+        "max_corriente": 0,
+        "maximo": 0
       }
     },
     "conserva_inferior": {
-      "min_corriente": 2200.0,
+      "min_corriente": 2200,
       "max_corriente": null,
       "maximo": null,
       "kilos": null,
       "changes": {
-        "min_corriente": 0.0,
+        "min_corriente": 0,
         "max_corriente": null,
         "maximo": null
       }
@@ -134,8 +134,8 @@
     "toros_buenos_especiales": {
       "min_corriente": null,
       "max_corriente": null,
-      "maximo": 3700.0,
-      "kilos": 550.0,
+      "maximo": 3700,
+      "kilos": 550,
       "changes": {
         "min_corriente": null,
         "max_corriente": null,
@@ -155,19 +155,19 @@
   },
   "indices_monthly": {
     "inmag_novillo": {
-      "mes": "Noviembre 2026",
-      "promedio": 4103.238,
-      "variacion": -0.5
+      "mes": "Diciembre 2026",
+      "promedio": 3962.696,
+      "variacion": -3.4
     },
     "igmag_general": {
-      "mes": "Noviembre 2026",
-      "promedio": 3667.809,
-      "variacion": -2.5
+      "mes": "Diciembre 2026",
+      "promedio": 3641.098,
+      "variacion": -0.7
     },
     "arrendamiento": {
-      "mes": "Noviembre 2026",
-      "promedio": 4165.759,
-      "variacion": -0.5
+      "mes": "Diciembre 2026",
+      "promedio": 4047.332,
+      "variacion": -2.8
     }
   }
 }
